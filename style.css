@@ -1,0 +1,209 @@
+/* GLOBAL */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+    color: #222;
+    line-height: 1.6;
+    animation: fadeIn 1.5s ease;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #0d47a1, #42a5f5, #7e57c2);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    margin: 0;
+    font-weight: 800;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    opacity: 0.95;
+    margin-top: 12px;
+}
+
+/* NAVIGATION BAR */
+nav {
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid #42a5f5;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 14px 0;
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+}
+
+nav ul li a {
+    font-size: 1.2rem;
+    color: #0d47a1;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+nav ul li a:hover {
+    background: #42a5f5;
+    color: white;
+    transform: scale(1.15);
+    box-shadow: 0 4px 12px rgba(66,165,245,0.5);
+}
+
+/* MAIN CONTAINER */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.2);
+    animation: fadeIn 1.5s ease;
+}
+
+/* SECTION TITLES */
+section h2 {
+    background: linear-gradient(135deg, #0d47a1, #42a5f5);
+    color: white;
+    padding: 14px 20px;
+    border-radius: 10px;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    display: inline-block;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* CV PHOTO */
+.cv-photo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cv-photo img {
+    width: 270px;
+    height: 270px;
+    border-radius: 20px;
+    object-fit: cover;
+    border: 6px solid #42a5f5;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    transition: 0.4s ease;
+}
+
+.cv-photo img:hover {
+    transform: scale(1.07) rotate(1deg);
+}
+
+/* INFO BOX */
+.info-box {
+    background: #f1f8ff;
+    padding: 20px;
+    border-radius: 14px;
+    border-left: 6px solid #42a5f5;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+/* DESCRIPTION */
+.description {
+    font-size: 1.15rem;
+    margin-bottom: 30px;
+}
+
+/* LISTS */
+.styled-list li {
+    margin-bottom: 12px;
+    padding-left: 5px;
+}
+
+/* GALLERY GRID */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.gallery-item {
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+}
+
+.caption {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #333;
+    font-weight: 700;
+}
+
+/* LIGHTBOX */
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 16px;
+    box-shadow: 0 6px 30px rgba(255,255,255,0.4);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #555;
+    margin-top: 30px;
+    font-size: 1.1rem;
+}
+
+/* ANIMATIONS */
+.fade-in {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
